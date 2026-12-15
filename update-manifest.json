@@ -1,0 +1,9 @@
+{
+  "product": "WINLAND",
+  "version": "4.0.0",
+  "channel": "stable",
+  "release_notes": "Initial WINLAND update system.",
+  "package": null,
+  "sha256": null,
+  "reboot_required": true
+}
